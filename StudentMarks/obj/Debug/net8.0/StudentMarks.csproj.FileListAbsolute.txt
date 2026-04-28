@@ -1,0 +1,14 @@
+C:\Users\kuhnv\source\repos\StudentMarks\bin\Debug\net8.0\StudentMarks.exe
+C:\Users\kuhnv\source\repos\StudentMarks\bin\Debug\net8.0\StudentMarks.deps.json
+C:\Users\kuhnv\source\repos\StudentMarks\bin\Debug\net8.0\StudentMarks.runtimeconfig.json
+C:\Users\kuhnv\source\repos\StudentMarks\bin\Debug\net8.0\StudentMarks.dll
+C:\Users\kuhnv\source\repos\StudentMarks\bin\Debug\net8.0\StudentMarks.pdb
+C:\Users\kuhnv\source\repos\StudentMarks\obj\Debug\net8.0\StudentMarks.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kuhnv\source\repos\StudentMarks\obj\Debug\net8.0\StudentMarks.AssemblyInfoInputs.cache
+C:\Users\kuhnv\source\repos\StudentMarks\obj\Debug\net8.0\StudentMarks.AssemblyInfo.cs
+C:\Users\kuhnv\source\repos\StudentMarks\obj\Debug\net8.0\StudentMarks.csproj.CoreCompileInputs.cache
+C:\Users\kuhnv\source\repos\StudentMarks\obj\Debug\net8.0\StudentMarks.dll
+C:\Users\kuhnv\source\repos\StudentMarks\obj\Debug\net8.0\refint\StudentMarks.dll
+C:\Users\kuhnv\source\repos\StudentMarks\obj\Debug\net8.0\StudentMarks.pdb
+C:\Users\kuhnv\source\repos\StudentMarks\obj\Debug\net8.0\StudentMarks.genruntimeconfig.cache
+C:\Users\kuhnv\source\repos\StudentMarks\obj\Debug\net8.0\ref\StudentMarks.dll
